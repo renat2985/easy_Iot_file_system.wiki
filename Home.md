@@ -1,4 +1,4 @@
-# Возможности page.htm?*
+# Возможности*
 
 ![](https://github.com/tretyakovsa/Sonoff_WiFi_switch/blob/09153997faf4803332067b032106da52a4254721/tutorial/id_block.png?raw=true)
 
