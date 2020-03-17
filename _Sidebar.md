@@ -10,7 +10,7 @@
 * [select](#user-content-Выпадающий-список)
 * [dropdown](#user-content-Выпадающий-список2)
 * [checkbox](#user-content-Чекбокс)
-* [iframe](#user-content-iframe (Вставляем-другие-Веб-страницы))
+* [iframe](#user-content-iframe-Вставляем-другие-Веб-страницы)
 * [range](#user-content-Ползунок)
 * [table](#user-content-Таблицы)
 * [csv](#user-content-Таблицы-csv)
