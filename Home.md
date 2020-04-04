@@ -84,7 +84,7 @@ _Все что находится вне content":[*] не меняется ди
 ```
 ```"action": "page.htm?setup",``` - url адресс. 
 
-В ссылке вы так же можно использовать javascript функции. Пример ```"action": "javascript:allert('hello');",```
+В ссылке вы так же можно использовать javascript функции. Пример ```"action": "javascript:alert('hello');",```
 
 ---
 
