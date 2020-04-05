@@ -161,7 +161,7 @@ _Все что находится вне content":[*] не меняется ди
 "action": "device?ssdp=[[testName]]&space=456"
 },
 ```
-Далее если сделав GET: device?ssdp=[[testName]]&space=456
+Далее если сделав GET: ```device?ssdp=[[testName]]&space=456```
 Мы получим ответ такого формата ```{"title":"work","class":"alert alert-warning"}``` то эти данные поменяются в type в котором "name":"test"
 
 
