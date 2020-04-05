@@ -79,10 +79,10 @@ _Все что находится вне content":[*] не меняется ди
 {
 "type": "link",
 "title": "Название ссылки",
-"action": "page.htm?setup"
+"action": "/?setup"
 },
 ```
-```"action": "page.htm?setup",``` - url адресс. 
+```"action": "/?setup",``` - url адресс. 
 
 В ссылке вы так же можно использовать javascript функции. Пример ```"action": "javascript:alert('hello');",```
 
