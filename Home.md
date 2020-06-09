@@ -445,3 +445,33 @@ _Все что находится вне content":[*] не меняется ди
 },
 ```
 ```"state":"5"``` количество подгружаемых записей.
+
+---
+
+### class, animated (Анимации)
+В новой версии вы можете к любому типу добавлять плавные анимации появления или исчезания элементов.
+Для этого в нужный вам type, нужно добавить class animated и любой из нижних эффектов.
+
+Пример:
+```json
+{
+"type": "h1",
+"class":"animated tdFadeInLeft",
+"title": "Заголовок {{ip}} текст"
+},
+```
+
+**Появления**
+`tdExpandIn`
+`tdFadeIn`
+`tdFadeInDown`
+`tdFadeInLeft`
+`tdFadeInUp`
+`tdFadeInRight`
+
+**Исчезания**
+`tdFadeOut`
+`tdFadeOutDown`
+`tdFadeOutLeft`
+`tdFadeOutUp`
+`tdFadeOutRight`
