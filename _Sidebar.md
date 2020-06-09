@@ -21,3 +21,6 @@
 * [file](#user-content-Подгруздка-дополнительных-файлов)
 * [loadJson](#user-content-Подгруздка-дополнительных-json-файлов)
 * [issues, commits](#user-content-Подгрузка-issues-commits-с-github)
+* [class, animated (Анимации)](#class-animated-Анимации)
+
+
