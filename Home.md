@@ -234,7 +234,7 @@ _Все что находится вне content":[*] не меняется ди
 
 В checkbox есть и 2 дизайнерских кнопки one или two, ```"design":"one"``` 
 А если добавить еще big-size то checkbox будет больше ```"design":"two big-size"``` 
-исходники: https://codepen.io/himalayasingh/pen/EdVzNL
+Источник: https://codepen.io/himalayasingh/pen/EdVzNL
 
 Здесь так же можно использовать ```"action": ""```
 
@@ -279,6 +279,7 @@ _Все что находится вне content":[*] не меняется ди
 ```
 
 В state должно быть обязательно 2 числа разделенные пробелом.
+Источник: https://codepen.io/mrfussy/pen/RwzRGor
 
 
 ---
